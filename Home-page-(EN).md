@@ -32,9 +32,11 @@ Users can:
 ## Sources
 
 1.	Создание приложений для смартфонов и планшетов под ОС Android. Практический курс. Для школьников... и не только | Фрайман З. — М.: Ленанд, 2018. — 504 с. ISBN 978-5-9710-5906-6
-2.	General Android programming tips http://developer.alexanderklimov.ru/android/
-3.	General Android programming tips https://developer.android.com/reference
-4.	Working with Firebase https://habr.com/ru/post/344428/
-5.	Chat App with Firebase https://www.youtube.com/playlist?list=PL0lO_mIqDDFUXOmQ5c6hurb2Nqvc1uCxe
-6.	Registration App with Firebase https://www.youtube.com/playlist?list=PL0lO_mIqDDFUZsrYgcoNHENCv76c4c9hE
+2.	General Android programming tips. http://developer.alexanderklimov.ru/android/
+3.	General Android programming tips. https://developer.android.com/reference
+4.	Working with Firebase. https://habr.com/ru/post/344428/
+5.	Chat App with Firebase. https://www.youtube.com/playlist?list=PL0lO_mIqDDFUXOmQ5c6hurb2Nqvc1uCxe
+6.	Registration App with Firebase. https://www.youtube.com/playlist?list=PL0lO_mIqDDFUZsrYgcoNHENCv76c4c9hE
+7.	Tests, Rules, Lessons. https://test-english.com/?__cf_chl_jschl_tk__=pmd_a0702dc3fb33361aaf231426064daf38502e6add-1627549413-0-gqNtZGzNAg2jcnBszQj6
+
 
