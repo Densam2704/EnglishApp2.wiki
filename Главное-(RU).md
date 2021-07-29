@@ -37,4 +37,5 @@ _English App_ - это курсовая работа. Авторы демонс�
 4.	Работа с Firebase https://habr.com/ru/post/344428/
 5.	Создания чата с Firebase https://www.youtube.com/playlist?list=PL0lO_mIqDDFUXOmQ5c6hurb2Nqvc1uCxe
 6.	Создание приложения с регистрацией и авторизацией с использованием https://www.youtube.com/playlist?list=PL0lO_mIqDDFUZsrYgcoNHENCv76c4c9hE
+7.	Материал для тестов, правил, уроков. https://test-english.com/?__cf_chl_jschl_tk__=pmd_a0702dc3fb33361aaf231426064daf38502e6add-1627549413-0-gqNtZGzNAg2jcnBszQj6
 
